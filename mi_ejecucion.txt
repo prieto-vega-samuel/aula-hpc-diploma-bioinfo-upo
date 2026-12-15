@@ -1,0 +1,19 @@
+Tarea 3LNX.3.1 - BLAST y supercomputacion
+Autor: Samuel Prieto Vega
+Fecha: 15/12/2026
+Script ejecutado: 02-blast.sbatch
+Comando: sbatch --parsable 02-blast.sbatch
+JobID: 1
+Estado del trabajo Slurm:
+Datos registrados en la captura anterior de scontrol:
+JobState=COMPLETED
+ExitCode=0:0
+RunTime=00:00:01
+Partition=docencia
+NodeList=aula01
+Contenido del archivo blast-1.out:
+Resultado: resultados/hits-1.tsv
+Número de alineamientos: 2
+Contenido del archivo resultados/hits-1.tsv:
+consulta_docente	referencia_objetivo	100.000	180	1.24e-93	325
+consulta_docente	referencia_objetivo	100.000	12	0.020	22.9
